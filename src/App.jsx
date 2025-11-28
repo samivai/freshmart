@@ -667,8 +667,8 @@ export default function App() {
                  <div className="col-span-2 md:col-span-1">
                     <h3 className="font-bold text-gray-900 mb-4">Visit Us</h3>
                     <ul className="space-y-3 text-sm text-gray-500">
-                        <li className="flex items-center gap-2"><MapPin size={16}/> 890 Fashion Ave, NY</li>
-                        <li className="flex items-center gap-2">📞 (212) 555-0199</li>
+                        <li className="flex items-center gap-2"><MapPin size={16}/> Dhaka, Bangladesh</li>
+                        <li className="flex items-center gap-2">📞 +8801700000000</li>
                         <li className="flex items-center gap-2 break-all">✉️ concierge@stylevault.com</li>
                     </ul>
                 </div>
